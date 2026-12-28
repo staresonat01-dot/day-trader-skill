@@ -152,6 +152,12 @@ for the 60 days to October 19 2026, the 10:15 AM opening-range scan, Yahoo's
 TSLA headlines that morning, the House Clerk's 2026 index, real PTR text and
 real XBRL facts. They reproduce every number in the example above.
 
+## Test a rule on years of daily data
+
+[`quant-research/`](quant-research/README.md) is a separate tool, not a skill:
+a daily backtester that runs one rule on many stocks, after costs, against
+holding SPY, and holds back the last 30% of the data for a final check.
+
 ## Fine print
 
 **Not financial advice.** This is software that reads public data and does
@@ -210,6 +216,7 @@ trader-broker/      SKILL.md, ticket.py, claude_desktop_config.example.json
 trader-alerts/      SKILL.md, alerts.py, alerts.example.json
 trader-analyst/     SKILL.md, facts.py, metrics.example.json
 trader-pelosi/      SKILL.md, ptr.py
+quant-research/     README.md, backtest.py, strategies.py
 tests/              unittest suite + offline fixtures
 ```
 
